@@ -1,0 +1,35 @@
+# Spaceman configuration.
+version = 1
+
+[[rules]]
+bundle_id = "com.spotify.client"
+action = "float"
+
+[settings]
+mouse_follows_focus = "display"
+
+[settings.gaps]
+inner = 8
+top = 8
+bottom = 8
+left = 8
+right = 8
+
+[labs]
+workspace_steps = true
+four_finger_swipe = true
+
+[shortcuts]
+modifier = "ctrl+alt"
+
+[shortcuts.bindings]
+"ctrl+alt+shift+l" = "switch next"
+"ctrl+alt+shift+h" = "switch prev"
+# "alt+-" = "none"
+# "alt+=" = "none"
+# "alt+7" = "none"
+# "alt+8" = "none"
+# "alt+9" = "none"
+# "alt+0" = "none"
+# "alt+shift+-" = "resize shrink"
+# "alt+shift+=" = "resize grow"
