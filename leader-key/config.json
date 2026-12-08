@@ -86,7 +86,7 @@
           "key" : "p",
           "label" : "Pause",
           "type" : "url",
-          "value" : "raycast-x://extensions/raycast/raycast-focus/pause-focus-session"
+          "value" : "raycast://extensions/vimtor/flow/pause-timer"
         },
         {
           "key" : "s",
@@ -147,49 +147,43 @@
           "key" : "1",
           "label" : "Workspace 1",
           "type" : "command",
-          "value" : "/opt/homebrew/bin/aerospace workspace 1"
+          "value" : "/opt/homebrew/bin/spaceman ctl switch 1"
         },
         {
           "key" : "2",
           "label" : "Workspace 2",
           "type" : "command",
-          "value" : "/opt/homebrew/bin/aerospace workspace 2"
+          "value" : "/opt/homebrew/bin/spaceman ctl switch 2"
         },
         {
           "key" : "3",
           "label" : "Workspace 3",
           "type" : "command",
-          "value" : "/opt/homebrew/bin/aerospace workspace 3"
+          "value" : "/opt/homebrew/bin/spaceman ctl switch 3"
         },
         {
           "key" : "4",
           "label" : "Workspace 4",
           "type" : "command",
-          "value" : "/opt/homebrew/bin/aerospace workspace 4"
+          "value" : "/opt/homebrew/bin/spaceman ctl switch 4"
         },
         {
           "key" : "5",
           "label" : "Workspace 5",
           "type" : "command",
-          "value" : "/opt/homebrew/bin/aerospace workspace 5"
+          "value" : "/opt/homebrew/bin/spaceman ctl switch 5"
         },
         {
-          "key" : "s",
-          "label" : "Resize Mode",
+          "key" : "6",
+          "label" : "Workspace 6",
           "type" : "command",
-          "value" : "/opt/homebrew/bin/aerospace mode resize"
+          "value" : "/opt/homebrew/bin/spaceman ctl switch 6"
         },
         {
           "key" : "f",
           "label" : "Toggle Fullscreen",
           "type" : "command",
-          "value" : "/opt/homebrew/bin/aerospace fullscreen"
-        },
-        {
-          "key" : "r",
-          "label" : "Reload Config",
-          "type" : "command",
-          "value" : "/opt/homebrew/bin/aerospace reload-config"
+          "value" : "/opt/homebrew/bin/spaceman ctl fullscreen"
         },
         {
           "key" : "c",
@@ -203,61 +197,67 @@
               "key" : "h",
               "label" : "Left",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move left"
+              "value" : "/opt/homebrew/bin/spaceman ctl move-direction left"
             },
             {
               "key" : "j",
               "label" : "Down",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move down"
+              "value" : "/opt/homebrew/bin/spaceman ctl move-direction down"
             },
             {
               "key" : "k",
               "label" : "Up",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move up"
+              "value" : "/opt/homebrew/bin/spaceman ctl move-direction up"
             },
             {
               "key" : "l",
               "label" : "Right",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move right"
+              "value" : "/opt/homebrew/bin/spaceman ctl move-direction right"
             },
             {
               "key" : "1",
               "label" : "Wokspace 1",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move-node-to-workspace 1"
+              "value" : "/opt/homebrew/bin/spaceman ctl move 1"
             },
             {
               "key" : "2",
               "label" : "Wokspace 2",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move-node-to-workspace 2"
+              "value" : "/opt/homebrew/bin/spaceman ctl move 2"
             },
             {
               "key" : "3",
               "label" : "Wokspace 3",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move-node-to-workspace 3"
+              "value" : "/opt/homebrew/bin/spaceman ctl move 3"
             },
             {
               "key" : "4",
               "label" : "Wokspace 4",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move-node-to-workspace 4"
+              "value" : "/opt/homebrew/bin/spaceman ctl move 4"
             },
             {
               "key" : "5",
               "label" : "Wokspace 5",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move-node-to-workspace 5"
+              "value" : "/opt/homebrew/bin/spaceman ctl move 5"
+            },
+            {
+              "key" : "6",
+              "label" : "Wokspace 6",
+              "type" : "command",
+              "value" : "/opt/homebrew/bin/spaceman ctl move 6"
             },
             {
               "key" : "m",
               "label" : "Workspace To Next Monitor",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace move-workspace-to-monitor --wrap-around next"
+              "value" : "/opt/homebrew/bin/spaceman ctl move-workspace"
             }
           ],
           "key" : "m",
@@ -270,54 +270,11 @@
               "key" : "f",
               "label" : "Floating",
               "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace layout floating tiling"
-            },
-            {
-              "key" : "a",
-              "label" : "Accordion",
-              "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace layout accordion horizontal vertical"
-            },
-            {
-              "key" : "t",
-              "label" : "Tiles",
-              "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace layout tiles vertical horizontal"
+              "value" : "/opt/homebrew/bin/spaceman ctl float"
             }
           ],
           "key" : "l",
           "label" : "Layout",
-          "type" : "group"
-        },
-        {
-          "actions" : [
-            {
-              "key" : "h",
-              "label" : "Left",
-              "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace join-with left"
-            },
-            {
-              "key" : "j",
-              "label" : "Down",
-              "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace join-with down"
-            },
-            {
-              "key" : "k",
-              "label" : "Up",
-              "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace join-with up"
-            },
-            {
-              "key" : "l",
-              "label" : "Right",
-              "type" : "command",
-              "value" : "/opt/homebrew/bin/aerospace join-with right"
-            }
-          ],
-          "key" : "j",
-          "label" : "Join",
           "type" : "group"
         }
       ],
