@@ -18,10 +18,12 @@ right = 8
 [labs]
 workspace_steps = true
 four_finger_swipe = true
+focus_border = true
+scratchpad = true
 
 [shortcuts]
 modifier = "ctrl+alt"
 
 [shortcuts.bindings]
-"ctrl+alt+shift+l" = "switch next"
-"ctrl+alt+shift+h" = "switch prev"
+"ctrl+alt+shift+right" = "switch next"
+"ctrl+alt+shift+left" = "switch prev"
